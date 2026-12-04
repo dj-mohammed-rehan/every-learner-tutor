@@ -21,6 +21,7 @@ export async function chat(messages, { json = false, retries = 1 } = {}) {
         }),
         signal: AbortSignal.timeout(15000),
       });
+      if (!res.ok) console.error("llm_error", MODEL, res.status, (await res.text().catch(() => "")).slice(0, 220).replace(/\s+/g, " "));
       if (res.status === 429) throw new Error("rate_limited");
       if (!res.ok) throw new Error(`llm_http_${res.status}`);
       const data = await res.json();
