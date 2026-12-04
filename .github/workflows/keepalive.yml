@@ -9,4 +9,4 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Ping health endpoint
-        run: curl -fsS --max-time 60 --retry 3 --retry-delay 10 https://every-learner-tutor.onrender.com/api/health
+        run: curl -fsS --max-time 60 --retry 3 --retry-delay 10 https://every-learner-tutor-us.onrender.com/api/health
