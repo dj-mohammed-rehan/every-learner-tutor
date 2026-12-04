@@ -1,5 +1,7 @@
 # A tutor for every learner
 
+**Live app:** https://every-learner-tutor.onrender.com (free tier: the first load can take up to a minute to wake up)
+
 An AI tutor that finds where a learner is stuck, teaches at their level in their language, and checks that they really learned. Built for Homingo Hackathon Edition 01, LLM apps track.
 
 **Loop:** pick a language and any topic, answer 3 quick diagnostic questions, chat with the tutor, then take a proof check with new questions.
